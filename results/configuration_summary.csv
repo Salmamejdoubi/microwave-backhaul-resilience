@@ -1,0 +1,7 @@
+budget,strategy,selected_flag,design_pass,heldout_pass
+10,Peak-only,456,0,0
+10,Robust,133,133,21
+20,Peak-only,564,57,24
+20,Robust,376,376,78
+40,Peak-only,564,57,24
+40,Robust,380,380,78

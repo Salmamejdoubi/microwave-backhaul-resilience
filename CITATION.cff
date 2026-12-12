@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite as a fun working research project, not a peer-reviewed publication."
+title: "Capacity Optimisation and Resilience Assessment of Microwave Backhaul Networks for 5G and Beyond"
+authors:
+  - family-names: Mejdoubi
+    given-names: Salma
+version: "0.1.0"
+date-released: 2024-09-07
+repository-code: "https://github.com/Salmamejdoubi/microwave-backhaul-resilience"
+type: software
